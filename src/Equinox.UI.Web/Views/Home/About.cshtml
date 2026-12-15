@@ -1,0 +1,32 @@
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<h1>@ViewData["Title"]</h1>
+<p class="lead">O Equinox Project é uma aplicação de exemplo em ASP.NET Core para gerenciar clientes. Veja o que ela faz.</p>
+<hr />
+
+<h2 class="h4">Clientes</h2>
+<p>
+    Você pode listar, ver detalhes, cadastrar, editar e remover clientes. Nome, e-mail e data de nascimento
+    são validados, e o cliente precisa ter pelo menos 18 anos.
+    <a asp-area="" asp-controller="Customer" asp-action="Index">Ver clientes</a>
+</p>
+
+<h2 class="h4">Histórico de alterações</h2>
+<p>
+    Cada mudança em um cliente é gravada como um evento (Event Sourcing). Na lista de clientes, o botão com o
+    ícone de relógio mostra o que mudou, quando e por quem.
+</p>
+
+<h2 class="h4">Usuários e permissões</h2>
+<p>
+    O registro e o login usam o ASP.NET Identity. Qualquer pessoa pode consultar os clientes; para cadastrar ou
+    editar é preciso ter a permissão <code>Customers: Write</code>, e para remover, <code>Customers: Remove</code>.
+</p>
+
+<h2 class="h4">API REST</h2>
+<p>
+    As mesmas operações de clientes estão disponíveis em uma API REST, com autenticação por token JWT e
+    documentação no Swagger.
+</p>
